@@ -1,0 +1,25 @@
+---
+import { Image } from 'astro:assets';
+import dashboardImg from '../assets/tech-dashboard.png';
+---
+<section class="section">
+    <div class="container two-col-grid">
+        <div class="content-col">
+            <span class="badge-orange">APPLICATION</span>
+            <h2 class="section-title-sm">Construction Site <br>Management</h2>
+            <p class="text-body">
+                Track progress, manage stockpiles, and ensure safety compliance with daily aerial site scans. Our software processes data into actionable 3D models within minutes.
+            </p>
+            <ul class="check-list">
+                <li><iconify-icon icon="solar:check-circle-bold" class="icon-accent"></iconify-icon> 2D Orthomosaics</li>
+                <li><iconify-icon icon="solar:check-circle-bold" class="icon-accent"></iconify-icon> 3D Point Clouds</li>
+                <li><iconify-icon icon="solar:check-circle-bold" class="icon-accent"></iconify-icon> BIM Integration</li>
+            </ul>
+        </div>
+        <div class="image-col">
+            <div class="tech-card-display" style="border:none; padding:0; overflow:hidden;">
+                <Image src={dashboardImg} alt="Drone Mapping Software Dashboard" style="width:100%; height:100%; object-fit:cover;" />
+            </div>
+        </div>
+    </div>
+</section>

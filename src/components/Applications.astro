@@ -1,0 +1,90 @@
+---
+import { Image } from 'astro:assets';
+import infraImg from '../assets/gallery-infra.png';
+import miningImg from '../assets/gallery-mining.png';
+import agriImg from '../assets/gallery-agri.png';
+---
+
+<section id="applications" class="section">
+    <div class="container">
+        <div class="section-top">
+            <h2 class="section-title">Applications</h2>
+        </div>
+
+        <div class="apps-wrapper">
+            <!-- App 1 -->
+            <div class="app-row">
+                <div class="app-content content-left">
+                    <div class="badge-container">
+                        <span class="app-badge">99.3%</span>
+                    </div>
+                    <h3 class="app-heading">Accurate Topographic <br> Mapping</h3>
+                    <p class="app-desc">
+                        Achieve centimeter-level precision in your surveys. Our drones capture high-resolution data that transforms into engineering-grade 2D and 3D maps.
+                    </p>
+                </div>
+                <div class="app-image">
+                     <div class="image-card">
+                        <Image src={infraImg} alt="Topographic Mapping" class="img-fill" />
+                    </div>
+                </div>
+            </div>
+
+            <!-- App 2 -->
+            <div class="app-row reverse">
+                <div class="app-image">
+                   <div class="image-card">
+                        <Image src={miningImg} alt="Volumetric Estimation" class="img-fill" />
+                    </div>
+                </div>
+                <div class="app-content content-right">
+                     <div class="badge-container">
+                        <span class="app-badge">4x</span>
+                     </div>
+                    <h3 class="app-heading">Faster Volumetric <br> Estimation</h3>
+                    <p class="app-desc">
+                        Calculate stockpile volumes in minutes, not days. Automated flight paths and processing remove human error and safety risks from mining sites.
+                    </p>
+                </div>
+            </div>
+
+            <!-- App 3 -->
+            <div class="app-row">
+                <div class="app-content content-left">
+                    <div class="badge-container">
+                        <span class="app-badge">97.6%</span>
+                    </div>
+                    <h3 class="app-heading">Accurate Volumetric <br> Estimation</h3>
+                    <p class="app-desc">
+                        Cover hundreds of acres in a single flight. Multi-spectral sensors provide insights into crop health, vegetation indices, and irrigation needs.
+                    </p>
+                </div>
+                <div class="app-image">
+                    <div class="image-card">
+                        <Image src={agriImg} alt="Data Collection" class="img-fill" />
+                    </div>
+                </div>
+            </div>
+
+             <!-- App 4 -->
+            <div class="app-row reverse">
+                <div class="app-image">
+                   <div class="image-card">
+                        <Image src={infraImg} alt="Data Collection 2" class="img-fill" />
+                    </div>
+                </div>
+                <div class="app-content content-right">
+                     <div class="badge-container">
+                        <span class="app-badge">3x</span>
+                     </div>
+                    <h3 class="app-heading">Rapid Data <br> Collection</h3>
+                    <p class="app-desc">
+                         Cover hundreds of acres in a single flight. Multi-spectral sensors provide insights into crop health, vegetation indices, and irrigation needs.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+

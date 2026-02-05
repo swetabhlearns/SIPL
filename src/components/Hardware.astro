@@ -1,0 +1,46 @@
+---
+
+import { Image } from 'astro:assets';
+import heavyDroneImg from '../assets/product-heavy.png';
+import scoutDroneImg from '../assets/product-scout.png';
+---
+<section id="products" class="section section-dark">
+    <div class="container">
+        <div class="text-center mb-16">
+            <span class="text-accent font-bold tracking-widest uppercase text-sm">Hardware</span>
+            <h2 class="text-white text-4xl font-bold mt-4">Engineered to Perform.</h2>
+        </div>
+
+        <div class="product-showcase">
+            <div class="product-card">
+                <div class="product-image-container" style="background: none; padding:0; height:auto; margin-bottom:1rem;">
+                    <Image src={heavyDroneImg} alt="Heavy Lift Drone" style="max-height: 250px; width: auto; margin: 0 auto; mix-blend-mode: lighten;" />
+                </div>
+                <div class="product-details">
+                    <h3>SI-X1 Enterprise</h3>
+                    <p class="text-gray-400 text-sm mb-6">Heavy lifter designed for package delivery and lidar scanning.</p>
+                    <div class="specs-row">
+                        <div class="spec"><strong>45m</strong><span>Flight Time</span></div>
+                        <div class="spec"><strong>10km</strong><span>Range</span></div>
+                        <div class="spec"><strong>5kg</strong><span>Payload</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-container" style="background: none; padding:0; height:auto; margin-bottom:1rem;">
+                    <Image src={scoutDroneImg} alt="Scout Drone" style="max-height: 250px; width: auto; margin: 0 auto; mix-blend-mode: lighten;" />
+                </div>
+                <div class="product-details">
+                    <h3>SI-M2 Scout</h3>
+                    <p class="text-gray-400 text-sm mb-6">Agile quadcopter for rapid reconnaissance and visual inspection.</p>
+                    <div class="specs-row">
+                        <div class="spec"><strong>32m</strong><span>Flight Time</span></div>
+                        <div class="spec"><strong>8km</strong><span>Range</span></div>
+                        <div class="spec"><strong>8K</strong><span>Camera</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

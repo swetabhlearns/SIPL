@@ -1,0 +1,63 @@
+---
+import { getImage } from 'astro:assets';
+import infraImg from '../assets/gallery-infra.png';
+import agriImg from '../assets/gallery-agri.png';
+import miningImg from '../assets/gallery-mining.png';
+import safetyImg from '../assets/gallery-safety.png';
+
+const optimizedInfraImg = await getImage({src: infraImg, format: 'webp'});
+const optimizedAgriImg = await getImage({src: agriImg, format: 'webp'});
+const optimizedMiningImg = await getImage({src: miningImg, format: 'webp'});
+const optimizedSafetyImg = await getImage({src: safetyImg, format: 'webp'});
+---
+
+<section id="solutions" class="section section-gray">
+    <div class="container">
+        <div class="section-top">
+            <h2 class="section-title">Solutions</h2>
+            <p class="section-desc">Tailored aerial intelligence for every industry.</p>
+        </div>
+
+        <div class="solutions-grid">
+            <!-- Card 1 -->
+            <div class="solution-card group">
+                <div class="solution-image-wrapper">
+                     <div class="solution-bg" style={{ backgroundImage: `url(${optimizedInfraImg.src})` }}></div>
+                </div>
+                <div class="solution-content">
+                    <h3 class="solution-title">Asset Inspection</h3>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+             <div class="solution-card group">
+                <div class="solution-image-wrapper">
+                     <div class="solution-bg" style={{ backgroundImage: `url(${optimizedAgriImg.src})` }}></div>
+                </div>
+                <div class="solution-content">
+                    <h3 class="solution-title">Crop Health</h3>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+             <div class="solution-card group">
+                <div class="solution-image-wrapper">
+                     <div class="solution-bg" style={{ backgroundImage: `url(${optimizedMiningImg.src})` }}></div>
+                </div>
+                <div class="solution-content">
+                    <h3 class="solution-title">Volumetric Survey</h3>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+             <div class="solution-card group">
+                 <div class="solution-image-wrapper">
+                     <div class="solution-bg" style={{ backgroundImage: `url(${optimizedSafetyImg.src})` }}></div>
+                </div>
+                <div class="solution-content">
+                    <h3 class="solution-title">Emergency Response</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

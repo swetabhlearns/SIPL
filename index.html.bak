@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Samriddhi Informatics | Aerial Intelligence</title>
+    <meta name="description" content="Advanced Drone Manufacturing and Data Solutions.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <style>
+        /* Inline critical CSS to prevent FOUC, full styles in style.css */
+        body {
+            opacity: 0;
+            transition: opacity 0.5s;
+        }
+    </style>
+</head>
+
+<body class="light-theme">
+    <div id="app">
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="container nav-wrapper">
+                <a href="#" class="brand">
+                    <!-- Placeholder for logo, using text for now or the image if available -->
+                    <img src="/logo.png" alt="Samriddhi" class="nav-logo">
+                </a>
+                <div class="nav-menu">
+                    <a href="#solutions" class="nav-item">Solutions</a>
+                    <a href="#products" class="nav-item">Products</a>
+                    <a href="#industries" class="nav-item">Industries</a>
+                    <a href="#about" class="nav-item">About Us</a>
+                </div>
+                <a href="#contact" class="btn btn-primary">Contact Sales</a>
+            </div>
+        </nav>
+
+        <main>
+
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-bg-overlay"></div>
+                <div class="container hero-container">
+                    <div class="hero-content">
+                        <span class="hero-overline">Autonomous Aerial Systems</span>
+                        <h1 class="hero-heading">Autonomy and Intelligence <br> <span
+                                class="text-accent">Redefined.</span></h1>
+                        <p class="hero-subhed">
+                            Deploy enterprise-grade drone fleets for mapping, surveillance, and logistics with
+                            millimeter-level precision.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#products" class="btn btn-primary btn-lg">Explore Drones</a>
+                            <a href="#demo" class="btn btn-outline btn-lg">Watch Demo</a>
+                        </div>
+                    </div>
+                    <!-- Hero Image/Graphic would take up the right side or background -->
+                    <div class="hero-visual" style="background-image: url('/assets/hero.png');">
+                        <!-- Abstract dotted map or drone image placeholder -->
+                        <div class="map-graphic"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Gallery / Use Cases Grid -->
+            <section id="solutions" class="section section-gray">
+                <div class="container">
+                    <div class="section-top">
+                        <h2 class="section-title">Our Gallery</h2>
+                        <p class="section-desc">Real-world applications of our aerial technology.</p>
+                    </div>
+
+                    <div class="gallery-grid">
+                        <!-- Gallery Item 1 -->
+                        <div class="gallery-card">
+                            <div class="gallery-img" style="background-image: url('/assets/gallery-infra.png');"></div>
+                            <div class="gallery-info">
+                                <h3>Infrastructure Monitoring</h3>
+                                <p>Automated visual inspection of bridges and towers.</p>
+                            </div>
+                        </div>
+                        <!-- Gallery Item 2 -->
+                        <div class="gallery-card">
+                            <div class="gallery-img" style="background-image: url('/assets/gallery-agri.png');"></div>
+                            <div class="gallery-info">
+                                <h3>Precision Agriculture</h3>
+                                <p>Multispectral imaging for crop health analysis.</p>
+                            </div>
+                        </div>
+                        <!-- Gallery Item 3 -->
+                        <div class="gallery-card">
+                            <div class="gallery-img" style="background-image: url('/assets/gallery-mining.png');"></div>
+                            <div class="gallery-info">
+                                <h3>Mining & Surveying</h3>
+                                <p>Volumetric measurements and topographic maps.</p>
+                            </div>
+                        </div>
+                        <!-- Gallery Item 4 -->
+                        <div class="gallery-card">
+                            <div class="gallery-img" style="background-image: url('/assets/gallery-safety.png');"></div>
+                            <div class="gallery-info">
+                                <h3>Public Safety</h3>
+                                <p>Rapid response and situational awareness.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Detailed Use Case / "What we do" -->
+            <section class="section">
+                <div class="container two-col-grid">
+                    <div class="content-col">
+                        <span class="badge-orange">APPLICATION</span>
+                        <h2 class="section-title-sm">Construction Site <br>Management</h2>
+                        <p class="text-body">
+                            Track progress, manage stockpiles, and ensure safety compliance with daily aerial site
+                            scans. Our software processes data into actionable 3D models within minutes.
+                        </p>
+                        <ul class="check-list">
+                            <li><iconify-icon icon="solar:check-circle-bold" class="icon-accent"></iconify-icon> 2D
+                                Orthomosaics</li>
+                            <li><iconify-icon icon="solar:check-circle-bold" class="icon-accent"></iconify-icon> 3D
+                                Point Clouds</li>
+                            <li><iconify-icon icon="solar:check-circle-bold" class="icon-accent"></iconify-icon> BIM
+                                Integration</li>
+                        </ul>
+                    </div>
+                    <div class="image-col">
+                        <div class="tech-card-display" style="border:none; padding:0; overflow:hidden;">
+                            <img src="/assets/tech-dashboard.png" alt="Drone Mapping Software Dashboard"
+                                style="width:100%; height:100%; object-fit:cover;">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Hardware Showcase -->
+            <section id="products" class="section section-dark">
+                <div class="container">
+                    <div class="text-center mb-16">
+                        <span class="text-accent font-bold tracking-widest uppercase text-sm">Hardware</span>
+                        <h2 class="text-white text-4xl font-bold mt-4">Engineered to Perform.</h2>
+                    </div>
+
+                    <div class="product-showcase">
+                        <!-- Product 1 -->
+                        <div class="product-card">
+                            <div class="product-image-container"
+                                style="background: none; padding:0; height:auto; margin-bottom:1rem;">
+                                <img src="/assets/product-heavy.png" alt="Heavy Lift Drone"
+                                    style="max-height: 250px; width: auto; margin: 0 auto; mix-blend-mode: lighten;">
+                            </div>
+                            <div class="product-details">
+                                <h3>SI-X1 Enterprise</h3>
+                                <p class="text-gray-400 text-sm mb-6">Heavy lifter designed for package delivery and
+                                    lidar scanning.</p>
+                                <div class="specs-row">
+                                    <div class="spec">
+                                        <strong>45m</strong>
+                                        <span>Flight Time</span>
+                                    </div>
+                                    <div class="spec">
+                                        <strong>10km</strong>
+                                        <span>Range</span>
+                                    </div>
+                                    <div class="spec">
+                                        <strong>5kg</strong>
+                                        <span>Payload</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div class="product-card">
+                            <div class="product-image-container"
+                                style="background: none; padding:0; height:auto; margin-bottom:1rem;">
+                                <img src="/assets/product-scout.png" alt="Scout Drone"
+                                    style="max-height: 250px; width: auto; margin: 0 auto; mix-blend-mode: lighten;">
+                            </div>
+                            <div class="product-details">
+                                <h3>SI-M2 Scout</h3>
+                                <p class="text-gray-400 text-sm mb-6">Agile quadcopter for rapid reconnaissance and
+                                    visual inspection.</p>
+                                <div class="specs-row">
+                                    <div class="spec">
+                                        <strong>32m</strong>
+                                        <span>Flight Time</span>
+                                    </div>
+                                    <div class="spec">
+                                        <strong>8km</strong>
+                                        <span>Range</span>
+                                    </div>
+                                    <div class="spec">
+                                        <strong>8K</strong>
+                                        <span>Camera</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Stats Section -->
+            <section class="section section-accent text-white">
+                <div class="container stats-grid">
+                    <div class="stat-item">
+                        <iconify-icon icon="solar:graph-up-broken" width="40"></iconify-icon>
+                        <div class="stat-number">99.3%</div>
+                        <div class="stat-label">Accuracy</div>
+                    </div>
+                    <div class="stat-item">
+                        <iconify-icon icon="solar:clock-circle-broken" width="40"></iconify-icon>
+                        <div class="stat-number">4X</div>
+                        <div class="stat-label">Faster Operations</div>
+                    </div>
+                    <div class="stat-item">
+                        <iconify-icon icon="solar:users-group-rounded-broken" width="40"></iconify-icon>
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Enterprise Clients</div>
+                    </div>
+                    <div class="stat-item">
+                        <iconify-icon icon="solar:map-point-broken" width="40"></iconify-icon>
+                        <div class="stat-number">240+</div>
+                        <div class="stat-label">Projects Mapped</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Mission / Vision -->
+            <section id="about" class="section">
+                <div class="container text-center max-w-3xl">
+                    <h2 class="section-title">Our Mission</h2>
+                    <p class="text-body-large mt-6">
+                        To democratize aerial intelligence for industries worldwide. We believe in a future where
+                        autonomous drones seamlessly integrate into daily operations, removing complexity and delivering
+                        actionable insights instantly.
+                    </p>
+                    <div class="mt-10 grid grid-cols-2 gap-4 max-w-2xl mx-auto">
+                        <img src="/assets/mission.png" alt="Mission" class="rounded-lg">
+                        <img src="/assets/team.png" alt="Team" class="rounded-lg">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Clients Scroll -->
+            <section class="section section-gray py-12">
+                <div class="container">
+                    <h4 class="text-center text-gray-500 uppercase tracking-widest text-xs font-bold mb-8">Trusted by
+                        Industry Leaders</h4>
+                    <div class="logos-marquee">
+                        <div class="marquee-content">
+                            <!-- Original Set -->
+                            <iconify-icon icon="simple-icons:construct3" width="48" class="client-logo"></iconify-icon>
+                            <iconify-icon icon="simple-icons:kater" width="48" class="client-logo"></iconify-icon>
+                            <iconify-icon icon="simple-icons:bentley" width="48" class="client-logo"></iconify-icon>
+                            <iconify-icon icon="simple-icons:autodesk" width="48" class="client-logo"></iconify-icon>
+                            <iconify-icon icon="simple-icons:nvidia" width="48" class="client-logo"></iconify-icon>
+                            <iconify-icon icon="simple-icons:siemens" width="48" class="client-logo"></iconify-icon>
+                            <iconify-icon icon="simple-icons:general-electric" width="48"
+                                class="client-logo"></iconify-icon>
+                            <iconify-icon icon="simple-icons:abb" width="48" class="client-logo"></iconify-icon>
+
+                            <!-- Duplicate Set for Loop -->
+                            <iconify-icon icon="simple-icons:construct3" width="48" class="client-logo"></iconify-icon>
+                            <iconify-icon icon="simple-icons:kater" width="48" class="client-logo"></iconify-icon>
+                            <iconify-icon icon="simple-icons:bentley" width="48" class="client-logo"></iconify-icon>
+                            <iconify-icon icon="simple-icons:autodesk" width="48" class="client-logo"></iconify-icon>
+                            <iconify-icon icon="simple-icons:nvidia" width="48" class="client-logo"></iconify-icon>
+                            <iconify-icon icon="simple-icons:siemens" width="48" class="client-logo"></iconify-icon>
+                            <iconify-icon icon="simple-icons:general-electric" width="48"
+                                class="client-logo"></iconify-icon>
+                            <iconify-icon icon="simple-icons:abb" width="48" class="client-logo"></iconify-icon>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer-industrial">
+                <div class="container footer-content">
+                    <div class="footer-col">
+                        <h5 class="footer-heading">Samriddhi</h5>
+                        <p class="text-gray-400 text-sm mt-4">Pioneering autonomous aerial solutions.</p>
+                    </div>
+                    <div class="footer-col">
+                        <h5 class="footer-heading">Product</h5>
+                        <ul class="footer-links">
+                            <li><a href="#">Hardware</a></li>
+                            <li><a href="#">Software</a></li>
+                            <li><a href="#">Enterprise</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h5 class="footer-heading">Connect</h5>
+                        <ul class="footer-links">
+                            <li><a href="#">LinkedIn</a></li>
+                            <li><a href="#">Twitter</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col" style="flex: 2;">
+                        <h5 class="footer-heading">Still Not Sure?</h5>
+                        <p class="text-gray-400 text-sm mt-2 mb-4">Book a free consultation with our drone experts.</p>
+                        <a href="#" class="btn btn-primary btn-sm">Book Consultation</a>
+                    </div>
+                </div>
+                <div class="container footer-bottom">
+                    &copy; 2026 Samriddhi Informatics. All rights reserved.
+                </div>
+            </footer>
+
+        </main>
+    </div>
+    <script type="module" src="/main.js"></script>
+</body>
+
+</html>

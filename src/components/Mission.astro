@@ -1,0 +1,18 @@
+---
+
+import { Image } from 'astro:assets';
+import missionImg from '../assets/mission.png';
+import teamImg from '../assets/team.png';
+---
+<section id="about" class="section">
+    <div class="container text-center max-w-3xl">
+        <h2 class="section-title">Our Mission</h2>
+        <p class="text-body-large mt-6">
+            To democratize aerial intelligence for industries worldwide. We believe in a future where autonomous drones seamlessly integrate into daily operations, removing complexity and delivering actionable insights instantly.
+        </p>
+        <div class="mt-10 grid grid-cols-2 gap-4 max-w-2xl mx-auto">
+            <Image src={missionImg} alt="Mission" class="rounded-lg" />
+            <Image src={teamImg} alt="Team" class="rounded-lg" />
+        </div>
+    </div>
+</section>

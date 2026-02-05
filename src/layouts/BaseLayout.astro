@@ -1,0 +1,127 @@
+---
+import '../styles/global.css';
+
+interface Props {
+	title?: string;
+	description?: string;
+}
+
+const { 
+  title = "Samriddhi Informatics | Aerial Intelligence", 
+  description = "Advanced Drone Manufacturing and Data Solutions." 
+} = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>{title}</title>
+		<meta name="description" content={description}>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+		<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+		<link rel="icon" type="image/png" href="/favicon.png" />
+		<link rel="sitemap" href="/sitemap-index.xml" />
+		
+		<!-- SEO & Open Graph -->
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content="https://samriddhiinformatics.com/" />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:image" content="/logo.png" />
+
+		<!-- Twitter -->
+		<meta property="twitter:card" content="summary_large_image" />
+		<meta property="twitter:url" content="https://samriddhiinformatics.com/" />
+		<meta property="twitter:title" content={title} />
+		<meta property="twitter:description" content={description} />
+		<meta property="twitter:image" content="/logo.png" />
+    <style>
+        /* Inline critical CSS to prevent FOUC */
+        body {
+            opacity: 0;
+            transition: opacity 0.5s;
+        }
+    </style>
+	</head>
+	<body class="light-theme">
+		<div id="app">
+			<!-- Navigation -->
+			<nav class="navbar">
+				<div class="container nav-wrapper">
+					<a href="/" class="brand">
+						<img src="/logo.png" alt="Samriddhi" class="nav-logo">
+					</a>
+					<div class="nav-menu">
+						<a href="#solutions" class="nav-item">Solutions</a>
+						<a href="#products" class="nav-item">Products</a>
+						<a href="#industries" class="nav-item">Industries</a>
+						<a href="#about" class="nav-item">About Us</a>
+					</div>
+					<a href="#contact" class="btn btn-primary">Contact Sales</a>
+				</div>
+			</nav>
+
+			<slot />
+
+			<!-- Footer -->
+			<footer class="footer-section">
+				<!-- CTA Banner -->
+				<div class="container footer-cta-container">
+					<div class="footer-cta-card">
+						 <div class="footer-cta-bg"></div>
+						 
+						<div class="relative z-10 max-w-xl">
+							<h2 class="footer-cta-title">Ready to Explore Samriddhi Informatics for your Business?</h2>
+							<a href="#contact" class="footer-cta-btn">Contact Us</a>
+						</div>
+						 <div class="relative z-10 mt-8 md:mt-0 hidden md:block">
+							<iconify-icon icon="game-icons:drone" class="text-gray-600 text-[150px] opacity-50"></iconify-icon>
+						</div>
+					</div>
+				</div>
+
+				<div class="container footer-links-grid">
+					<div class="footer-col px-4">
+						<div class="brand mb-6 text-white flex items-center gap-2">
+							<span class="footer-brand">Samriddhi <span class="text-[#FFD700]">Informatics</span></span>
+						</div>
+					</div>
+					<div class="footer-col px-4">
+						<h4 class="footer-heading">Services</h4>
+						<ul class="footer-list">
+							<li><a href="#">Topographic Mapping</a></li>
+							<li><a href="#">Asset Inspection</a></li>
+							<li><a href="#">Crop Health</a></li>
+							<li><a href="#">Emergency Response</a></li>
+						</ul>
+					</div>
+					<div class="footer-col px-4">
+						<h4 class="footer-heading">Company</h4>
+						<ul class="footer-list">
+							<li><a href="#">About Us</a></li>
+							<li><a href="#">Technology</a></li>
+							<li><a href="#">Careers</a></li>
+							<li><a href="#">Contact</a></li>
+						</ul>
+					</div>
+					<div class="footer-col px-4">
+						<h4 class="footer-heading">Contact</h4>
+						<ul class="footer-list">
+							<li><a href="#">info@samriddhiinformatics.com</a></li>
+							<li><a href="#">+91 98765 43210</a></li>
+							<li><a href="#">Mumbai, India</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="footer-copyright">
+					&copy; {new Date().getFullYear()} Samriddhi Informatics. All rights reserved.
+				</div>
+			</footer>
+		</div>
+		<script src="../scripts/main.js"></script>
+	</body>
+</html>
